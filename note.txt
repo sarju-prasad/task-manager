@@ -1,0 +1,7 @@
+vite
+tailwindcss setup
+headles UI
+Install all requirement for the Project (npm install tailwindcss @tailwindcss/vite  @headlessui/react  @reduxjs/toolkit clsx moment react-icon react-redux react-router-dom rechart sonner)
+
+https://github.com/CodeWaveWithAsante/MERN_TM/tree/main/client
+https://www.youtube.com/watch?v=PDWgxqOzvxo&list=PLeR-H2WqA8sNzkIhNA0TwW44oitkknc8G
